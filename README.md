@@ -1,5 +1,9 @@
 # Double Pendulum Simulation
+![Double Pendulum Demo](DoublePendulum.gif)
+
+
 A physics simulation of a double pendulum, made in C using the Raylib graphics library. This project visualizes the chaotics motion of two masses linked together by two rods.
+
 
 
 ### Details
